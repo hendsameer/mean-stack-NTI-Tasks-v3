@@ -1,0 +1,13 @@
+.bigger-navbar {
+  font-size: 1.25rem; /* Makes the text bigger */
+  padding: 1.5rem 1rem; /* Increases padding around the content */
+}
+
+.bigger-navbar .navbar-brand {
+  font-size: 1.75rem; /* Makes the brand text even bigger */
+}
+
+/* Make sure the navbar links also increase in size */
+.bigger-navbar .nav-link {
+  font-size: 1.25rem;
+}
